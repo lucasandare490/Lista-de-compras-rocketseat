@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quicklist | High Contrast Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div id="app">
+        <div class="logo-container">
+            <i class="ph-fill ph-list-checks symbol-intense"></i>
+            <span class="logo-text">quicklist</span>
+        </div>
+
+        <div class="card-container">
+            <header>
+                <a href="#" class="back-button">
+                    <i class="ph ph-arrow-left"></i> 
+                    <span>Voltar</span>
+                </a>
+                <h1>Compras da semana</h1>
+            </header>
+
+            <form id="item-form">
+                <input type="text" id="item-input" placeholder="Adicione um novo item" autocomplete="off">
+                <button type="submit">Adicionar item</button>
+            </form>
+
+            <ul id="shopping-list">
+                </ul>
+
+            <div id="alert-container" class="hidden">
+                <div class="alert">
+                    <div class="alert-content">
+                        <i class="ph-fill ph-warning-circle"></i>
+                        <span>O item foi removido da lista</span>
+                    </div>
+                    <button class="close-alert"><i class="ph ph-x"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

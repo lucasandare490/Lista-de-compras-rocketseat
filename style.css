@@ -1,0 +1,192 @@
+:root {
+    /* Azul mais intenso e vibrante */
+    --intense-blue: #005FB8; 
+    --intense-blue-hover: #004A91;
+    --text-black: #000000;
+    --text-grey: #4B5563;
+    --bg-page: #F3F4F6;
+    --border-color: #D1D5DB;
+    --error-red: #B91C1C;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-page);
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    color: var(--text-black);
+}
+
+#app {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Logo: Símbolo Azul e Texto Preto */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 48px;
+}
+
+.symbol-intense {
+    font-size: 34px;
+    color: var(--intense-blue);
+}
+
+.logo-text {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--text-black);
+    letter-spacing: -1.5px;
+}
+
+/* Header */
+.card-container { width: 100%; }
+header { margin-bottom: 32px; }
+
+/* Botão Voltar: Texto Preto e Ícone Azul */
+.back-button {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+    color: var(--text-black); /* Texto Preto */
+}
+
+.back-button i {
+    color: var(--intense-blue); /* Ícone Azul */
+    font-size: 16px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--text-black);
+}
+
+/* Form */
+#item-form {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+#item-input {
+    flex: 1;
+    padding: 16px 20px;
+    border: 2px solid var(--border-color); /* Borda um pouco mais grossa para destacar */
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.2s;
+}
+
+#item-input:focus {
+    border-color: var(--intense-blue);
+}
+
+button[type="submit"] {
+    background-color: var(--intense-blue);
+    color: white;
+    border: none;
+    padding: 0 28px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+    box-shadow: 0 4px 12px rgba(0, 95, 184, 0.2);
+}
+
+button[type="submit"]:hover {
+    background-color: var(--intense-blue-hover);
+    transform: translateY(-1px);
+}
+
+/* Lista */
+#shopping-list { display: flex; flex-direction: column; gap: 12px; list-style: none; }
+
+.item {
+    background: white;
+    padding: 18px 24px;
+    border-radius: 14px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.item-left { display: flex; align-items: center; gap: 16px; font-weight: 500; }
+
+/* Checkbox Azul Intenso Arredondado */
+input[type="checkbox"] {
+    appearance: none;
+    width: 24px;
+    height: 24px;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    cursor: pointer;
+    position: relative;
+    transition: 0.2s;
+}
+
+input[type="checkbox"]:checked {
+    background-color: var(--intense-blue);
+    border-color: var(--intense-blue);
+}
+
+input[type="checkbox"]:checked::after {
+    content: '✔';
+    color: white;
+    font-size: 14px;
+    font-weight: 900;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #9CA3AF;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.delete-btn:hover { color: var(--error-red); }
+
+/* Alerta */
+.alert {
+    background-color: var(--error-red);
+    color: white;
+    padding: 16px 24px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.hidden { display: none; }
